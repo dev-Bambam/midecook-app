@@ -4,6 +4,7 @@
 
 @layer base {
   :root {
+    /* Existing color variables */
     --background: 0 0% 100%;
     --foreground: 222.2 84% 4.9%;
     --card: 0 0% 100%;
@@ -29,9 +30,14 @@
     --chart-3: 197 37% 24%;
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
+
+    /* --- ADD THE FONT VARIABLES HERE --- */
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
   }
 
   .dark {
+    /* ... Your dark mode variables ... */
     --background: 222.2 84% 4.9%;
     --foreground: 210 40% 98%;
     --card: 222.2 84% 4.9%;
@@ -65,6 +71,11 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+  
+  /* --- ADD THE FONT-FAMILY HERE --- */
+  html {
+    font-family: var(--font-sans);
   }
 }
 
